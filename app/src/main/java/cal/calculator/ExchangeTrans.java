@@ -216,8 +216,8 @@ public class ExchangeTrans extends AppCompatActivity {
         double amount = Double.parseDouble(tv_Expression.getText().toString());
         double result = 0.0;
 
-        String apiKey = getResources().getString(R.string.exchange_rate_api_key);
-        String baseUrl = "https://v6.exchangerate-api.com/v6/988834e83c3aa05762d89b5c/latest/";
+        String apiKey = getString(R.string.exchange_rate_api_key);
+        String baseUrl = "https://v6.exchangerate-api.com/v6/" + apiKey + "/latest/USD";
 
         String targetCurrency = ""; // Initialize targetCurrency variable
 
